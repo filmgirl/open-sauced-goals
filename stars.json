@@ -1,15 +1,27 @@
 [
   {
+    "full_name": "BerriAI/litellm",
+    "stargazers_count": 65790,
+    "open_issues_count": 6428,
+    "forks_count": 14382
+  },
+  {
+    "full_name": "stuible/disbar",
+    "stargazers_count": 565,
+    "open_issues_count": 3,
+    "forks_count": 18
+  },
+  {
     "full_name": "mxhm11cr/WSM",
-    "stargazers_count": 8166,
-    "open_issues_count": 100,
-    "forks_count": 521
+    "stargazers_count": 8459,
+    "open_issues_count": 111,
+    "forks_count": 545
   },
   {
     "full_name": "Forward-Future/scarlet",
-    "stargazers_count": 2151,
-    "open_issues_count": 7,
-    "forks_count": 247
+    "stargazers_count": 2194,
+    "open_issues_count": 8,
+    "forks_count": 254
   },
   {
     "full_name": "hosom/herdr-evangelion",
@@ -19,50 +31,50 @@
   },
   {
     "full_name": "ammaarreshi/WindowsiOS",
-    "stargazers_count": 569,
+    "stargazers_count": 573,
     "open_issues_count": 11,
-    "forks_count": 104
+    "forks_count": 107
   },
   {
     "full_name": "taylorwilsdon/google_workspace_mcp",
-    "stargazers_count": 3687,
-    "open_issues_count": 73,
-    "forks_count": 1177
+    "stargazers_count": 3692,
+    "open_issues_count": 74,
+    "forks_count": 1179
   },
   {
     "full_name": "nfzerox/VirtualMacOniPad",
-    "stargazers_count": 2202,
+    "stargazers_count": 2211,
     "open_issues_count": 34,
-    "forks_count": 116
+    "forks_count": 117
   },
   {
     "full_name": "nfzerox/ipod_theme",
-    "stargazers_count": 215,
+    "stargazers_count": 216,
     "open_issues_count": 0,
     "forks_count": 9
   },
   {
     "full_name": "Cam396/ProjectMalum",
-    "stargazers_count": 745,
-    "open_issues_count": 2,
-    "forks_count": 43
+    "stargazers_count": 892,
+    "open_issues_count": 3,
+    "forks_count": 48
   },
   {
     "full_name": "nfzerox/VirtualIntelMacOnAppleSilicon",
-    "stargazers_count": 892,
-    "open_issues_count": 27,
-    "forks_count": 50
+    "stargazers_count": 897,
+    "open_issues_count": 29,
+    "forks_count": 51
   },
   {
     "full_name": "herdrdev/herdr-core",
-    "stargazers_count": 1363,
-    "open_issues_count": 486,
-    "forks_count": 404
+    "stargazers_count": 1410,
+    "open_issues_count": 508,
+    "forks_count": 414
   },
   {
     "full_name": "lhz56/bento",
-    "stargazers_count": 386,
-    "open_issues_count": 1,
+    "stargazers_count": 388,
+    "open_issues_count": 7,
     "forks_count": 34
   },
   {
@@ -73,51 +85,51 @@
   },
   {
     "full_name": "heygen-com/hyperframes",
-    "stargazers_count": 111602,
-    "open_issues_count": 314,
-    "forks_count": 10463
+    "stargazers_count": 113437,
+    "open_issues_count": 355,
+    "forks_count": 10715
   },
   {
     "full_name": "MiniMax-AI/MiniMax-M4",
-    "stargazers_count": 1353,
+    "stargazers_count": 1369,
     "open_issues_count": 4,
-    "forks_count": 62
+    "forks_count": 64
   },
   {
     "full_name": "FootballManagerMCP/FootballManagerMCP",
     "stargazers_count": 74,
-    "open_issues_count": 5,
-    "forks_count": 9
+    "open_issues_count": 9,
+    "forks_count": 11
   },
   {
     "full_name": "nfzerox/NanoApps",
-    "stargazers_count": 331,
+    "stargazers_count": 337,
     "open_issues_count": 7,
-    "forks_count": 33
+    "forks_count": 34
   },
   {
     "full_name": "palantir/policy-bot",
-    "stargazers_count": 1107,
+    "stargazers_count": 1108,
     "open_issues_count": 137,
     "forks_count": 177
   },
   {
     "full_name": "nfzerox/iOSOniPodNano",
-    "stargazers_count": 700,
+    "stargazers_count": 703,
     "open_issues_count": 8,
     "forks_count": 18
   },
   {
     "full_name": "crest-browser/Crest",
-    "stargazers_count": 1621,
-    "open_issues_count": 504,
-    "forks_count": 173
+    "stargazers_count": 1631,
+    "open_issues_count": 468,
+    "forks_count": 178
   },
   {
     "full_name": "p-e-w/heretic",
-    "stargazers_count": 49519,
+    "stargazers_count": 49842,
     "open_issues_count": 70,
-    "forks_count": 11108
+    "forks_count": 11335
   },
   {
     "full_name": "apple/creator-studio-doc-format",
@@ -127,56 +139,44 @@
   },
   {
     "full_name": "zed-industries/gpui",
-    "stargazers_count": 8335,
-    "open_issues_count": 381,
-    "forks_count": 434
+    "stargazers_count": 8751,
+    "open_issues_count": 396,
+    "forks_count": 551
   },
   {
     "full_name": "pdparchitect/noodle",
-    "stargazers_count": 400,
-    "open_issues_count": 222,
-    "forks_count": 32
+    "stargazers_count": 405,
+    "open_issues_count": 224,
+    "forks_count": 30
   },
   {
     "full_name": "gulivan/worker755",
-    "stargazers_count": 268,
+    "stargazers_count": 269,
     "open_issues_count": 0,
     "forks_count": 12
   },
   {
     "full_name": "mvanhorn/last30days-skill",
-    "stargazers_count": 86516,
-    "open_issues_count": 19,
-    "forks_count": 7698
+    "stargazers_count": 87371,
+    "open_issues_count": 44,
+    "forks_count": 7772
   },
   {
     "full_name": "stablyai/orca",
-    "stargazers_count": 202192,
-    "open_issues_count": 15299,
-    "forks_count": 13109
+    "stargazers_count": 210926,
+    "open_issues_count": 14440,
+    "forks_count": 13688
   },
   {
     "full_name": "retransmission/retransmission",
     "stargazers_count": 122,
-    "open_issues_count": 75,
+    "open_issues_count": 79,
     "forks_count": 17
   },
   {
     "full_name": "adamengst/setshot-app",
-    "stargazers_count": 141,
+    "stargazers_count": 142,
     "open_issues_count": 2,
     "forks_count": 3
-  },
-  {
-    "full_name": "bostrot/wslmanager",
-    "stargazers_count": 4109,
-    "open_issues_count": 10,
-    "forks_count": 188
-  },
-  {
-    "full_name": "nyllon-software/SignuDoc",
-    "stargazers_count": 4372,
-    "open_issues_count": 75,
-    "forks_count": 988
   }
 ]
